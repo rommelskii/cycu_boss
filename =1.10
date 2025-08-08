@@ -1,0 +1,2 @@
+Requirement already satisfied: scipy in /opt/anaconda3/envs/project/lib/python3.12/site-packages (1.16.1)
+Requirement already satisfied: numpy<2.6,>=1.25.2 in /opt/anaconda3/envs/project/lib/python3.12/site-packages (from scipy) (2.3.2)
